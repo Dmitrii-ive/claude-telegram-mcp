@@ -1,0 +1,6 @@
+node_modules/
+config.json
+bun.lock
+bun.lockb
+*.session
+.DS_Store

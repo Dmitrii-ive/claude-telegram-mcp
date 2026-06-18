@@ -1,0 +1,20 @@
+{
+  "name": "telegram-mcp-server",
+  "version": "1.0.0",
+  "description": "Local, read-only, folder-scoped Telegram userbot MCP server (GramJS).",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "qr": "bun run src/qr-login.ts",
+    "login": "bun run src/login.ts",
+    "folders": "bun run src/diagnose.ts",
+    "probe": "bun run src/probe.ts",
+    "start": "bun run src/server.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "qrcode-terminal": "^0.12.0",
+    "telegram": "^2.26.22",
+    "zod": "^3.23.8"
+  }
+}
